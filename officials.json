@@ -1,0 +1,594 @@
+{
+  "dataVersion": 1,
+  "checkedDate": "2026-12-28",
+  "national": {
+    "president": "Donald J. Trump",
+    "vicePresident": "JD Vance",
+    "speaker": "Mike Johnson",
+    "chiefJustice": "John Roberts",
+    "supremeCourtJustices": 9,
+    "presidentParty": "Republican (Party)",
+    "notes": "Speaker Mike Johnson is Speaker of the House in the Congress seated in 2026; the Speaker is re-elected when the new House convenes in early January 2027 and must be re-verified after the new House organizes."
+  },
+  "states": [
+    {
+      "code": "AL",
+      "name": "Alabama",
+      "capital": "Montgomery",
+      "governor": "Tommy Tuberville",
+      "senators": [
+        "Barry Moore",
+        "Katie Britt"
+      ],
+      "note": "Governor and Senate seat both changed in Nov 2026: Tuberville left the U.S. Senate to become governor; Barry Moore won his former Senate seat."
+    },
+    {
+      "code": "AK",
+      "name": "Alaska",
+      "capital": "Juneau",
+      "governor": "Jonathan Kreiss-Tomkins",
+      "senators": [
+        "Mary Peltola",
+        "Lisa Murkowski"
+      ],
+      "note": "Senate seat changed hands in Nov 2026: Mary Peltola defeated incumbent Dan Sullivan. New governor took office December 7, 2026."
+    },
+    {
+      "code": "AZ",
+      "name": "Arizona",
+      "capital": "Phoenix",
+      "governor": "Katie Hobbs",
+      "senators": [
+        "Ruben Gallego",
+        "Mark Kelly"
+      ]
+    },
+    {
+      "code": "AR",
+      "name": "Arkansas",
+      "capital": "Little Rock",
+      "governor": "Sarah Huckabee Sanders",
+      "senators": [
+        "Tom Cotton",
+        "John Boozman"
+      ],
+      "note": "Governor re-elected in Nov 2026; result was an AP call in the sources checked, with certification not separately confirmed there — re-verify in January 2027."
+    },
+    {
+      "code": "CA",
+      "name": "California",
+      "capital": "Sacramento",
+      "governor": "Xavier Becerra",
+      "senators": [
+        "Alex Padilla",
+        "Adam Schiff"
+      ],
+      "note": "Xavier Becerra takes office January 4, 2027, succeeding Gavin Newsom."
+    },
+    {
+      "code": "CO",
+      "name": "Colorado",
+      "capital": "Denver",
+      "governor": "Phil Weiser",
+      "senators": [
+        "Michael Bennet",
+        "John Hickenlooper"
+      ],
+      "note": "Governor changed in Nov 2026: Phil Weiser succeeds Jared Polis."
+    },
+    {
+      "code": "CT",
+      "name": "Connecticut",
+      "capital": "Hartford",
+      "governor": "Ned Lamont",
+      "senators": [
+        "Richard Blumenthal",
+        "Chris Murphy"
+      ],
+      "note": "Governor re-elected in Nov 2026; result was an AP call in the sources checked, with certification not separately confirmed there — re-verify in January 2027."
+    },
+    {
+      "code": "DE",
+      "name": "Delaware",
+      "capital": "Dover",
+      "governor": "Matt Meyer",
+      "senators": [
+        "Chris Coons",
+        "Lisa Blunt Rochester"
+      ]
+    },
+    {
+      "code": "FL",
+      "name": "Florida",
+      "capital": "Tallahassee",
+      "governor": "Byron Donalds",
+      "senators": [
+        "Rick Scott",
+        "Ashley Moody"
+      ],
+      "note": "Governor changed in Nov 2026: Byron Donalds succeeds Ron DeSantis. Ashley Moody kept her Senate seat in a Nov 2026 special election for the seat she was appointed to in 2025."
+    },
+    {
+      "code": "GA",
+      "name": "Georgia",
+      "capital": "Atlanta",
+      "governor": "Keisha Lance Bottoms",
+      "senators": [
+        "Jon Ossoff",
+        "Raphael Warnock"
+      ],
+      "note": "Governor changed party in Nov 2026: Keisha Lance Bottoms succeeds Brian Kemp."
+    },
+    {
+      "code": "HI",
+      "name": "Hawaii",
+      "capital": "Honolulu",
+      "governor": "Josh Green",
+      "senators": [
+        "Brian Schatz",
+        "Mazie Hirono"
+      ],
+      "note": "Governor re-elected in Nov 2026; new term began December 7, 2026. Result was an AP call in the sources checked — re-verify in January 2027."
+    },
+    {
+      "code": "ID",
+      "name": "Idaho",
+      "capital": "Boise",
+      "governor": "Brad Little",
+      "senators": [
+        "Mike Crapo",
+        "Jim Risch"
+      ]
+    },
+    {
+      "code": "IL",
+      "name": "Illinois",
+      "capital": "Springfield",
+      "governor": "J.B. Pritzker",
+      "senators": [
+        "Tammy Duckworth",
+        "Juliana Stratton"
+      ],
+      "note": "Senate seat changed in Nov 2026: Juliana Stratton succeeds Dick Durbin, who did not run."
+    },
+    {
+      "code": "IN",
+      "name": "Indiana",
+      "capital": "Indianapolis",
+      "governor": "Mike Braun",
+      "senators": [
+        "Jim Banks",
+        "Todd Young"
+      ]
+    },
+    {
+      "code": "IA",
+      "name": "Iowa",
+      "capital": "Des Moines",
+      "governor": "Rob Sand",
+      "senators": [
+        "Chuck Grassley",
+        "Josh Turek"
+      ],
+      "note": "Governor and Senate seat both changed party in Nov 2026: Rob Sand succeeds Kim Reynolds; Josh Turek won the open Senate seat formerly held by Joni Ernst. Governor result was an AP call in the sources checked — re-verify certification in January 2027."
+    },
+    {
+      "code": "KS",
+      "name": "Kansas",
+      "capital": "Topeka",
+      "governor": "Cindy Holscher",
+      "senators": [
+        "Jerry Moran",
+        "Adam Hamilton"
+      ],
+      "note": "Governor and Senate seat changed in Nov 2026: Cindy Holscher succeeds Laura Kelly (governor race was the closest of 2026, certified December 1, 2026); Adam Hamilton defeated incumbent Senator Roger Marshall."
+    },
+    {
+      "code": "KY",
+      "name": "Kentucky",
+      "capital": "Frankfort",
+      "governor": "Andy Beshear",
+      "senators": [
+        "Rand Paul",
+        "Andy Barr"
+      ],
+      "note": "Senate seat changed in Nov 2026: Andy Barr succeeds Mitch McConnell, who did not run."
+    },
+    {
+      "code": "LA",
+      "name": "Louisiana",
+      "capital": "Baton Rouge",
+      "governor": "Jeff Landry",
+      "senators": [
+        "John Kennedy",
+        "Julia Letlow"
+      ],
+      "note": "Senate seat changed in Nov 2026: Julia Letlow won the seat after incumbent Bill Cassidy lost renomination in the primary. Winning margin was close (1.8 points)."
+    },
+    {
+      "code": "ME",
+      "name": "Maine",
+      "capital": "Augusta",
+      "governor": "Hannah Pingree",
+      "senators": [
+        "Angus King",
+        "Troy Jackson"
+      ],
+      "note": "Governor and Senate seat changed in Nov 2026: Hannah Pingree succeeds Janet Mills; Troy Jackson defeated incumbent Senator Susan Collins."
+    },
+    {
+      "code": "MD",
+      "name": "Maryland",
+      "capital": "Annapolis",
+      "governor": "Wes Moore",
+      "senators": [
+        "Angela Alsobrooks",
+        "Chris Van Hollen"
+      ]
+    },
+    {
+      "code": "MA",
+      "name": "Massachusetts",
+      "capital": "Boston",
+      "governor": "Maura Healey",
+      "senators": [
+        "Elizabeth Warren",
+        "Ed Markey"
+      ]
+    },
+    {
+      "code": "MI",
+      "name": "Michigan",
+      "capital": "Lansing",
+      "governor": "Jocelyn Benson",
+      "senators": [
+        "Elissa Slotkin",
+        "Abdul El-Sayed"
+      ],
+      "note": "Governor and Senate seat changed in Nov 2026: Jocelyn Benson succeeds Gretchen Whitmer; Abdul El-Sayed won the open Senate seat formerly held by Gary Peters."
+    },
+    {
+      "code": "MN",
+      "name": "Minnesota",
+      "capital": "Saint Paul",
+      "governor": "Amy Klobuchar",
+      "senators": [
+        "Peggy Flanagan",
+        "Kelly Morrison"
+      ],
+      "note": "UNCERTAIN / TRANSITION: Governor Amy Klobuchar was a U.S. Senator until she takes office as governor on January 4, 2027. She announced December 21, 2026 that she will appoint Kelly Morrison to her Senate seat effective January 4, 2027; Morrison serves temporarily until a November 2027 special election. At the January 3, 2027 seating of the new Congress the seat is still Klobuchar's — re-verify after January 4. Peggy Flanagan won the other seat in Nov 2026, succeeding Tina Smith."
+    },
+    {
+      "code": "MS",
+      "name": "Mississippi",
+      "capital": "Jackson",
+      "governor": "Tate Reeves",
+      "senators": [
+        "Roger Wicker",
+        "Scott Colom"
+      ],
+      "note": "Senate seat changed hands in Nov 2026 in the closest Senate race (0.9 points): Scott Colom defeated incumbent Cindy Hyde-Smith by 8,031 votes; AP called the race November 11, Hyde-Smith conceded, and the result was certified December 1, 2026. Close race — re-verify in January 2027."
+    },
+    {
+      "code": "MO",
+      "name": "Missouri",
+      "capital": "Jefferson City",
+      "governor": "Mike Kehoe",
+      "senators": [
+        "Josh Hawley",
+        "Eric Schmitt"
+      ]
+    },
+    {
+      "code": "MT",
+      "name": "Montana",
+      "capital": "Helena",
+      "governor": "Greg Gianforte",
+      "senators": [
+        "Tim Sheehy",
+        "Kurt Alme"
+      ],
+      "note": "Senate seat changed in Nov 2026: Kurt Alme succeeds Steve Daines, who did not run."
+    },
+    {
+      "code": "NE",
+      "name": "Nebraska",
+      "capital": "Lincoln",
+      "governor": "Jim Pillen",
+      "senators": [
+        "Deb Fischer",
+        "Pete Ricketts"
+      ]
+    },
+    {
+      "code": "NV",
+      "name": "Nevada",
+      "capital": "Carson City",
+      "governor": "Aaron Ford",
+      "senators": [
+        "Catherine Cortez Masto",
+        "Jacky Rosen"
+      ],
+      "note": "Governor changed party in Nov 2026: Aaron Ford defeated incumbent Joe Lombardo."
+    },
+    {
+      "code": "NH",
+      "name": "New Hampshire",
+      "capital": "Concord",
+      "governor": "Kelly Ayotte",
+      "senators": [
+        "Maggie Hassan",
+        "Chris Pappas"
+      ],
+      "note": "Senate seat changed in Nov 2026: Chris Pappas succeeds Jeanne Shaheen, who did not run. Governor re-elected; result was an AP call in the sources checked — re-verify in January 2027."
+    },
+    {
+      "code": "NJ",
+      "name": "New Jersey",
+      "capital": "Trenton",
+      "governor": "Mikie Sherrill",
+      "senators": [
+        "Cory Booker",
+        "Andy Kim"
+      ]
+    },
+    {
+      "code": "NM",
+      "name": "New Mexico",
+      "capital": "Santa Fe",
+      "governor": "Deb Haaland",
+      "senators": [
+        "Martin Heinrich",
+        "Ben Ray Luján"
+      ],
+      "note": "Governor changed in Nov 2026: Deb Haaland (Debra Haaland) succeeds Michelle Lujan Grisham."
+    },
+    {
+      "code": "NY",
+      "name": "New York",
+      "capital": "Albany",
+      "governor": "Kathy Hochul",
+      "senators": [
+        "Chuck Schumer",
+        "Kirsten Gillibrand"
+      ]
+    },
+    {
+      "code": "NC",
+      "name": "North Carolina",
+      "capital": "Raleigh",
+      "governor": "Josh Stein",
+      "senators": [
+        "Ted Budd",
+        "Roy Cooper"
+      ],
+      "note": "Senate seat changed party in Nov 2026: Roy Cooper won the open seat formerly held by Thom Tillis, who did not run."
+    },
+    {
+      "code": "ND",
+      "name": "North Dakota",
+      "capital": "Bismarck",
+      "governor": "Kelly Armstrong",
+      "senators": [
+        "John Hoeven",
+        "Kevin Cramer"
+      ]
+    },
+    {
+      "code": "OH",
+      "name": "Ohio",
+      "capital": "Columbus",
+      "governor": "Amy Acton",
+      "senators": [
+        "Bernie Moreno",
+        "Sherrod Brown"
+      ],
+      "note": "Governor and Senate seat both changed party in Nov 2026: Amy Acton succeeds Mike DeWine; Sherrod Brown defeated appointed incumbent Jon Husted in a special Senate election."
+    },
+    {
+      "code": "OK",
+      "name": "Oklahoma",
+      "capital": "Oklahoma City",
+      "governor": "Mike Mazzei",
+      "senators": [
+        "James Lankford",
+        "Kevin Hern"
+      ],
+      "note": "Governor changed in Nov 2026: Mike Mazzei succeeds Kevin Stitt. Senate seat changed: Kevin Hern won the seat vacated by Markwayne Mullin in 2026 and was sworn in November 30, 2026."
+    },
+    {
+      "code": "OR",
+      "name": "Oregon",
+      "capital": "Salem",
+      "governor": "Tina Kotek",
+      "senators": [
+        "Ron Wyden",
+        "Jeff Merkley"
+      ]
+    },
+    {
+      "code": "PA",
+      "name": "Pennsylvania",
+      "capital": "Harrisburg",
+      "governor": "Josh Shapiro",
+      "senators": [
+        "John Fetterman",
+        "Dave McCormick"
+      ]
+    },
+    {
+      "code": "RI",
+      "name": "Rhode Island",
+      "capital": "Providence",
+      "governor": "Helena Foulkes",
+      "senators": [
+        "Jack Reed",
+        "Sheldon Whitehouse"
+      ],
+      "note": "Governor changed in Nov 2026: Helena Foulkes succeeds Daniel McKee, who lost renomination in the primary."
+    },
+    {
+      "code": "SC",
+      "name": "South Carolina",
+      "capital": "Columbia",
+      "governor": "Alan Wilson",
+      "senators": [
+        "Tim Scott",
+        "Annie Andrews"
+      ],
+      "note": "Governor changed in Nov 2026: Alan Wilson succeeds Henry McMaster. Senate seat changed hands in a special-election context: Annie Andrews defeated appointed incumbent Darline Graham, who had held the seat after Lindsey Graham's death — re-verify seating in January 2027."
+    },
+    {
+      "code": "SD",
+      "name": "South Dakota",
+      "capital": "Pierre",
+      "governor": "Larry Rhoden",
+      "senators": [
+        "John Thune",
+        "Mike Rounds"
+      ]
+    },
+    {
+      "code": "TN",
+      "name": "Tennessee",
+      "capital": "Nashville",
+      "governor": "Marsha Blackburn",
+      "senators": [
+        "Bill Hagerty",
+        "Marsha Blackburn"
+      ],
+      "note": "UNCERTAIN: Marsha Blackburn is listed as senator at the January 3, 2027 seating, but she resigns in January 2027 to become governor (takes office January 16, 2027) and, as governor, will appoint her own Senate successor. No appointee had been named as of December 28, 2026 — this seat MUST be re-verified in January 2027. Governor result was an AP call in the sources checked."
+    },
+    {
+      "code": "TX",
+      "name": "Texas",
+      "capital": "Austin",
+      "governor": "Gina Hinojosa",
+      "senators": [
+        "Ted Cruz",
+        "James Talarico"
+      ],
+      "note": "Governor and Senate seat both changed party in Nov 2026: Gina Hinojosa defeated incumbent Governor Greg Abbott; James Talarico won the Senate seat after incumbent John Cornyn lost renomination. Governor result was an AP call in the sources checked — re-verify certification in January 2027."
+    },
+    {
+      "code": "UT",
+      "name": "Utah",
+      "capital": "Salt Lake City",
+      "governor": "Spencer Cox",
+      "senators": [
+        "Mike Lee",
+        "John Curtis"
+      ]
+    },
+    {
+      "code": "VT",
+      "name": "Vermont",
+      "capital": "Montpelier",
+      "governor": "Phil Scott",
+      "senators": [
+        "Bernie Sanders",
+        "Peter Welch"
+      ]
+    },
+    {
+      "code": "VA",
+      "name": "Virginia",
+      "capital": "Richmond",
+      "governor": "Abigail Spanberger",
+      "senators": [
+        "Mark Warner",
+        "Tim Kaine"
+      ]
+    },
+    {
+      "code": "WA",
+      "name": "Washington",
+      "capital": "Olympia",
+      "governor": "Bob Ferguson",
+      "senators": [
+        "Patty Murray",
+        "Maria Cantwell"
+      ]
+    },
+    {
+      "code": "WV",
+      "name": "West Virginia",
+      "capital": "Charleston",
+      "governor": "Patrick Morrisey",
+      "senators": [
+        "Shelley Moore Capito",
+        "Jim Justice"
+      ]
+    },
+    {
+      "code": "WI",
+      "name": "Wisconsin",
+      "capital": "Madison",
+      "governor": "David Crowley",
+      "senators": [
+        "Tammy Baldwin",
+        "Ron Johnson"
+      ],
+      "note": "Governor changed in Nov 2026: David Crowley succeeds Tony Evers."
+    },
+    {
+      "code": "WY",
+      "name": "Wyoming",
+      "capital": "Cheyenne",
+      "governor": "Eric Barlow",
+      "senators": [
+        "John Barrasso",
+        "Harriet Hageman"
+      ],
+      "note": "Governor and Senate seat changed in Nov 2026: Eric Barlow succeeds Mark Gordon; Harriet Hageman succeeds Senator Cynthia Lummis, who did not run."
+    },
+    {
+      "code": "DC",
+      "name": "District of Columbia",
+      "capital": "Washington",
+      "governor": "Janeese Lewis George",
+      "senators": [],
+      "note": "District of Columbia has no governor and no U.S. Senators. The name shown is the Mayor: Janeese Lewis George, elected November 3, 2026, takes office January 2, 2027, succeeding Muriel Bowser. For the citizenship test, DC has no U.S. Senators."
+    },
+    {
+      "code": "PR",
+      "name": "Puerto Rico",
+      "capital": "San Juan",
+      "governor": "Jenniffer González-Colón",
+      "senators": [],
+      "note": "Puerto Rico has no U.S. Senators (it elects a non-voting Resident Commissioner). Governor elected in 2024; next gubernatorial election is 2028."
+    },
+    {
+      "code": "GU",
+      "name": "Guam",
+      "capital": "Hagåtña",
+      "governor": "Vicente Ada",
+      "senators": [],
+      "note": "Guam has no U.S. Senators (it elects a non-voting House delegate). Governor changed in Nov 2026: Vicente Ada, commonly known as Tony Ada, was elected November 3, 2026 (51.5%) and takes office January 4, 2027, succeeding term-limited Lou Leon Guerrero."
+    },
+    {
+      "code": "VI",
+      "name": "U.S. Virgin Islands",
+      "capital": "Charlotte Amalie",
+      "governor": "Stacey Plaskett",
+      "senators": [],
+      "note": "U.S. Virgin Islands has no U.S. Senators (it elects a non-voting House delegate). Governor changed in Nov 2026: Stacey Plaskett was elected November 3, 2026 and takes office January 4, 2027, succeeding term-limited Albert Bryan."
+    },
+    {
+      "code": "AS",
+      "name": "American Samoa",
+      "capital": "Pago Pago",
+      "governor": "Nikolao Pula",
+      "senators": [],
+      "note": "American Samoa has no U.S. Senators (it elects a non-voting House delegate). Governor's full name is Pula'ali'i Nikolao Pula; elected in 2024, in office since January 3, 2025."
+    },
+    {
+      "code": "MP",
+      "name": "Northern Mariana Islands",
+      "capital": "Saipan",
+      "governor": "Ralph Torres",
+      "senators": [],
+      "note": "Northern Mariana Islands has no U.S. Senators (it elects a non-voting House delegate). Governor changed in 2026: Ralph Torres won a November 20, 2026 runoff (53.1%) after counting was delayed until December 4, 2026, and takes office January 11, 2027, succeeding David Apatang — re-verify in January 2027."
+    }
+  ]
+}
