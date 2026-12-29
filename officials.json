@@ -1,5 +1,6 @@
 {
-  "dataVersion": 1,
+  "schemaVersion": 1,
+  "dataVersion": 2,
   "checkedDate": "2026-12-28",
   "national": {
     "president": "Donald J. Trump",
@@ -59,6 +60,8 @@
       "name": "California",
       "capital": "Sacramento",
       "governor": "Xavier Becerra",
+      "governorBefore": "Gavin Newsom",
+      "governorEffectiveFrom": "2027-01-04",
       "senators": [
         "Alex Padilla",
         "Adam Schiff"
@@ -256,6 +259,11 @@
         "Peggy Flanagan",
         "Kelly Morrison"
       ],
+      "senatorsBefore": [
+        "Peggy Flanagan",
+        "Amy Klobuchar"
+      ],
+      "senatorsEffectiveFrom": "2027-01-04",
       "note": "UNCERTAIN / TRANSITION: Governor Amy Klobuchar was a U.S. Senator until she takes office as governor on January 4, 2027. She announced December 21, 2026 that she will appoint Kelly Morrison to her Senate seat effective January 4, 2027; Morrison serves temporarily until a November 2027 special election. At the January 3, 2027 seating of the new Congress the seat is still Klobuchar's — re-verify after January 4. Peggy Flanagan won the other seat in Nov 2026, succeeding Tina Smith."
     },
     {
@@ -563,6 +571,8 @@
       "name": "Guam",
       "capital": "Hagåtña",
       "governor": "Vicente Ada",
+      "governorBefore": "Lou Leon Guerrero",
+      "governorEffectiveFrom": "2027-01-04",
       "senators": [],
       "note": "Guam has no U.S. Senators (it elects a non-voting House delegate). Governor changed in Nov 2026: Vicente Ada, commonly known as Tony Ada, was elected November 3, 2026 (51.5%) and takes office January 4, 2027, succeeding term-limited Lou Leon Guerrero."
     },
@@ -587,6 +597,8 @@
       "name": "Northern Mariana Islands",
       "capital": "Saipan",
       "governor": "Ralph Torres",
+      "governorBefore": "David Apatang",
+      "governorEffectiveFrom": "2027-01-11",
       "senators": [],
       "note": "Northern Mariana Islands has no U.S. Senators (it elects a non-voting House delegate). Governor changed in 2026: Ralph Torres won a November 20, 2026 runoff (53.1%) after counting was delayed until December 4, 2026, and takes office January 11, 2027, succeeding David Apatang — re-verify in January 2027."
     }
